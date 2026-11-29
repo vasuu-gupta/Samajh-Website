@@ -1,2 +1,2 @@
-# Samajh-Website
+# samajh-website
 Website for Samajh
